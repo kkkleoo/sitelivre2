@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+:root {
+    --azul-clash: #1E90FF;
+    --dourado-clash: #FFD700;
+    --vermelho-clash: #FF4040;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Luckiest Guy', cursive;
+    background-color: var(--azul-clash);
+    color: white;
+}
+
+header {
+    background-color: var(--dourado-clash);
+    border-bottom: 5px solid var(--vermelho-clash);
+}
+
+.nav-link {
+    color: var(--vermelho-clash);
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    color: var(--azul-clash);
+}
+
+.inicio-fundo {
+    background-image: url('img/bgclash.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    border: 5px solid var(--vermelho-clash);
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.botao-inicio {
+    background-color: var(--vermelho-clash);
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+
+.botao-inicio:hover {
+    background-color: var(--dourado-clash);
+    color: black;
+}
+
+.display-4 {
+    text-shadow: 3px 3px var(--azul-clash);
+}
+
+#clash {
+    padding-top: 5rem;
+    background: url('img/coroa-clash.png') top right no-repeat;
+    background-size: 150px 150px;
+}
+
+h2 {
+    font-family: 'Luckiest Guy', cursive;
+    font-size: 2.5em;
+    color: var(--dourado-clash);
+}
+
+#galeria {
+    background-color: var(--azul-clash);
+    border-top: 5px solid var(--dourado-clash);
+    border-bottom: 5px solid var(--dourado-clash);
+}
+
+.fundo-galeria {
+    background: url('img/coroa-clash.png') bottom right no-repeat;
+    background-size: 100px 100px;
+}
+
+#contato {
+    background-image: url('img/fundo-clash.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 4px solid var(--dourado-clash);
+}
+
+.formulario button {
+    background-color: var(--vermelho-clash);
+    border: none;
+    color: white;
+}
+
+.formulario button:hover {
+    background-color: var(--dourado-clash);
+    color: black;
+}
+
+footer {
+    background-color: var(--dourado-clash);
+    color: black;
+    border-top: 5px solid var(--vermelho-clash);
+}
